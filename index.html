@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabrina Lemos | Designer Gráfica</title>
+<style>
+  :root{--cor:#ff2e88;--cor2:#ff7ab5;--fundo:#0a0a0a;--card:#161616;--texto:#fff;--suave:#ccc}
+  body.roxo{--cor:#9b30ff;--cor2:#c77dff}
+  body.dourado{--cor:#d4af37;--cor2:#f1d27a}
+  body.azul{--cor:#00b4ff;--cor2:#6fd8ff}
+  body.verde{--cor:#00c853;--cor2:#69f0ae}
+  body.claro{--cor:#ff2e88;--cor2:#ff7ab5;--fundo:#fff5f9;--card:#fff;--texto:#1a1a1a;--suave:#555}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;transition:background .3s,color .3s}
+  html{scroll-behavior:smooth}
+  body{background:var(--fundo);color:var(--texto)}
+  a{text-decoration:none;color:inherit}
+  .container{width:90%;max-width:1100px;margin:auto}
+  header{position:fixed;top:0;width:100%;background:var(--fundo);border-bottom:2px solid var(--cor);z-index:20}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap;gap:10px}
+  .logo{font-size:23px;font-weight:bold}.logo span{color:var(--cor)}
+  .menu{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+  .menu a:hover{color:var(--cor)}
+  .idioma{background:var(--cor);color:#fff;border:none;padding:8px 16px;border-radius:30px;font-weight:bold;cursor:pointer}
+  .temas{display:flex;gap:7px}
+  .tema{width:24px;height:24px;border-radius:50%;border:2px solid #fff3;cursor:pointer}
+  .hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 60px}
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .tag{display:inline-block;background:var(--cor);color:#fff;padding:7px 16px;border-radius:30px;font-weight:bold;font-size:14px;margin-bottom:20px}
+  h1{font-size:54px;line-height:1.05}h1 span{color:var(--cor)}
+  .hero p{color:var(--suave);font-size:19px;line-height:1.6;margin:22px 0 32px}
+  .btn{display:inline-block;background:var(--cor);color:#fff;padding:15px 30px;border-radius:30px;font-weight:bold;margin-right:10px}
+  .btn.outline{background:transparent;border:2px solid var(--cor);color:var(--cor)}
+  .foto-wrap{text-align:center}
+  .foto{width:300px;height:300px;max-width:80vw;object-fit:cover;border-radius:50%;border:5px solid var(--cor);cursor:pointer;background:var(--card)}
+  .dica{color:var(--suave);font-size:13px;margin-top:12px}
+  section{padding:80px 0}
+  h2{font-size:38px;text-align:center;margin-bottom:14px}h2 span{color:var(--cor)}
+  .sub{text-align:center;color:var(--suave);margin-bottom:45px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+  .card{background:var(--card);border:1px solid #8883;border-top:4px solid var(--cor);border-radius:16px;padding:30px 24px}
+  .icon{font-size:40px;margin-bottom:16px}
+  .card p{color:var(--suave);line-height:1.6;margin-top:10px}
+  .skills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .skill{border:2px solid var(--cor);color:var(--cor2);padding:10px 20px;border-radius:30px;font-weight:bold}
+  .trabalho{background:var(--card);border:1px solid #8883;border-radius:16px;overflow:hidden}
+  .trabalho img{width:100%;height:220px;object-fit:cover;display:block;cursor:pointer;background:linear-gradient(135deg,var(--cor),#222)}
+  .trabalho .texto{padding:20px}.trabalho p{color:var(--suave);margin-top:8px}
+  .contato{text-align:center}
+  footer{text-align:center;padding:26px;border-top:1px solid #8883;color:var(--suave)}
+  .whats{position:fixed;right:20px;bottom:20px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;z-index:20}
+  @media(max-width:800px){.hero-grid{grid-template-columns:1fr;text-align:center}h1{font-size:40px}.menu a{display:none}.btn{display:block;margin:0 0 12px}}
+</style>
+</head>
+<body>
+
+<header><div class="container"><nav>
+  <div class="logo">Sabrina <span>Lemos</span></div>
+  <div class="menu">
+    <a href="#servicos" data-pt="Serviços" data-en="Services" data-es="Servicios">Serviços</a>
+    <a href="#sobre" data-pt="Sobre" data-en="About" data-es="Sobre mí">Sobre</a>
+    <a href="#portfolio" data-pt="Portfólio" data-en="Portfolio" data-es="Portafolio">Portfólio</a>
+    <a href="#contato" data-pt="Contato" data-en="Contact" data-es="Contacto">Contato</a>
+    <div class="temas">
+      <div class="tema" style="background:#ff2e88" onclick="tema('')" title="Rosa"></div>
+      <div class="tema" style="background:#9b30ff" onclick="tema('roxo')" title="Roxo"></div>
+      <div class="tema" style="background:#d4af37" onclick="tema('dourado')" title="Dourado"></div>
+      <div class="tema" style="background:#00b4ff" onclick="tema('azul')" title="Azul"></div>
+      <div class="tema" style="background:#00c853" onclick="tema('verde')" title="Verde"></div>
+      <div class="tema" style="background:#fff" onclick="tema('claro')" title="Claro"></div>
+    </div>
+    <button class="idioma" onclick="traduzir()" id="btnIdioma">🌐 EN</button>
+  </div>
+</nav></div></header>
+
+<section class="hero"><div class="container"><div class="hero-grid">
+  <div>
+    <div class="tag" data-pt="DESIGNER GRÁFICA" data-en="GRAPHIC DESIGNER" data-es="DISEÑADORA GRÁFICA">DESIGNER GRÁFICA</div>
+    <h1 data-pt="Design que vende, arte que chama atenção." data-en="Design that sells, art that gets attention." data-es="Diseño que vende, arte que llama la atención.">Design que vende, arte que chama atenção.</h1>
+    <p data-pt="Sou Sabrina Lemos, designer gráfica especialista em jornal, diagramação e mídias sociais. Transformo sua ideia em arte profissional pronta pra atrair cliente." data-en="I am Sabrina Lemos, a graphic designer specialized in newspapers, layout design and social media. I turn your idea into professional art ready to attract clients." data-es="Soy Sabrina Lemos, diseñadora gráfica especializada en periódicos, diagramación y redes sociales. Convierto tu idea en arte profesional listo para atraer clientes.">Sou Sabrina Lemos, designer gráfica especialista em jornal, diagramação e mídias sociais. Transformo sua ideia em arte profissional pronta pra atrair cliente.</p>
+    <a class="btn" href="https://wa.me/5511982311608" target="_blank" data-pt="Pedir orçamento" data-en="Get a quote" data-es="Pedir presupuesto">Pedir orçamento</a>
+    <a class="btn outline" href="#portfolio" data-pt="Ver trabalhos" data-en="See my work" data-es="Ver trabajos">Ver trabalhos</a>
+  </div>
+  <div class="foto-wrap">
+    <!-- FOTO DELA: troque foto-sabrina.jpg pelo arquivo da foto -->
+    <img class="foto" id="fotoSabrina" src="foto-sabrina.jpg" alt="Sabrina Lemos" onclick="escolher(this)">
+    <p class="dica" data-pt="Clique na foto pra trocar" data-en="Click the photo to change it" data-es="Haz clic en la foto para cambiarla">Clique na foto pra trocar</p>
+  </div>
+</div></div></section>
+
+<section id="servicos"><div class="container">
+  <h2 data-pt="Meus Serviços" data-en="My Services" data-es="Mis Servicios">Meus Serviços</h2>
+  <p class="sub" data-pt="Arte profissional pra sua empresa vender mais" data-en="Professional art to help your business sell more" data-es="Arte profesional para que tu empresa venda más">Arte profissional pra sua empresa vender mais</p>
+  <div class="grid">
+    <div class="card"><div class="icon">📰</div><h3 data-pt="Jornal" data-en="Newspaper" data-es="Periódico">Jornal</h3><p data-pt="Criação e montagem completa de jornal, com capa chamativa e páginas organizadas." data-en="Complete newspaper creation and layout, with an eye-catching cover and organized pages." data-es="Creación y montaje completo de periódicos, con portada llamativa y páginas organizadas.">Criação e montagem completa de jornal, com capa chamativa e páginas organizadas.</p></div>
+    <div class="card"><div class="icon">🛒</div><h3 data-pt="Jornal de Mercado" data-en="Supermarket Flyer" data-es="Folleto de Mercado">Jornal de Mercado</h3><p data-pt="Tabloide de ofertas que faz o cliente parar, olhar o preço e entrar na loja." data-en="Offer flyers that make customers stop, check the price and walk into the store." data-es="Folletos de ofertas que hacen que el cliente se detenga, mire el precio y entre a la tienda.">Tabloide de ofertas que faz o cliente parar, olhar o preço e entrar na loja.</p></div>
+    <div class="card"><div class="icon">📐</div><h3 data-pt="Diagramação" data-en="Layout Design" data-es="Diagramación">Diagramação</h3><p data-pt="Organização de textos, fotos e anúncios com leitura fácil e visual profissional." data-en="Organization of text, photos and ads with easy reading and a professional look." data-es="Organización de textos, fotos y anuncios con lectura fácil y aspecto profesional.">Organização de textos, fotos e anúncios com leitura fácil e visual profissional.</p></div>
+    <div class="card"><div class="icon">📱</div><h3 data-pt="Mídias Sociais" data-en="Social Media" data-es="Redes Sociales">Mídias Sociais</h3><p data-pt="Posts e stories pra Instagram e Facebook que param o dedo de quem tá rolando." data-en="Posts and stories for Instagram and Facebook that stop the scroll." data-es="Publicaciones e historias para Instagram y Facebook que detienen el dedo al deslizar.">Posts e stories pra Instagram e Facebook que param o dedo de quem tá rolando.</p></div>
+  </div>
+</div></section>
+
+<section id="sobre"><div class="container">
+  <h2 data-pt="Sobre Mim" data-en="About Me" data-es="Sobre Mí">Sobre Mim</h2>
+  <p class="sub" data-pt="Trabalho com CorelDRAW e estou me especializando em Photoshop pra entregar cada vez mais qualidade." data-en="I work with CorelDRAW and I am specializing in Photoshop to deliver even more quality." data-es="Trabajo con CorelDRAW y me estoy especializando en Photoshop para entregar cada vez más calidad.">Trabalho com CorelDRAW e estou me especializando em Photoshop pra entregar cada vez mais qualidade.</p>
+  <div class="skills">
+    <div class="skill">CorelDRAW</div>
+    <div class="skill" data-pt="Photoshop (estudando)" data-en="Photoshop (studying)" data-es="Photoshop (estudiando)">Photoshop (estudando)</div>
+    <div class="skill" data-pt="Diagramação" data-en="Layout" data-es="Diagramación">Diagramação</div>
+    <div class="skill" data-pt="Mídias Sociais" data-en="Social Media" data-es="Redes Sociales">Mídias Sociais</div>
+  </div>
+</div></section>
+
+<section id="portfolio"><div class="container">
+  <h2 data-pt="Meus Trabalhos" data-en="My Work" data-es="Mis Trabajos">Meus Trabalhos</h2>
+  <p class="sub" data-pt="Clique em cada espaço pra colocar a imagem do trabalho" data-en="Click each space to add the work image" data-es="Haz clic en cada espacio para poner la imagen del trabajo">Clique em cada espaço pra colocar a imagem do trabalho</p>
+  <div class="grid">
+    <!-- TRABALHOS: troque trabalho1.jpg, trabalho2.jpg etc pelas imagens reais -->
+    <div class="trabalho"><img src="trabalho1.jpg" alt="Trabalho 1" onclick="escolher(this)"><div class="texto"><h3 data-pt="Jornal" data-en="Newspaper" data-es="Periódico">Jornal</h3><p data-pt="Capa e páginas diagramadas." data-en="Cover and layout pages." data-es="Portada y páginas diagramadas.">Capa e páginas diagramadas.</p></div></div>
+    <div class="trabalho"><img src="trabalho2.jpg" alt="Trabalho 2" onclick="escolher(this)"><div class="texto"><h3 data-pt="Jornal de Mercado" data-en="Supermarket Flyer" data-es="Folleto de Mercado">Jornal de Mercado</h3><p data-pt="Tabloide de ofertas semanal." data-en="Weekly offer flyer." data-es="Folleto de ofertas semanal.">Tabloide de ofertas semanal.</p></div></div>
+    <div class="trabalho"><img src="trabalho3.jpg" alt="Trabalho 3" onclick="escolher(this)"><div class="texto"><h3 data-pt="Mídias Sociais" data-en="Social Media" data-es="Redes Sociales">Mídias Sociais</h3><p data-pt="Posts pra Instagram." data-en="Instagram posts." data-es="Publicaciones para Instagram.">Posts pra Instagram.</p></div></div>
+    <div class="trabalho"><img src="trabalho4.jpg" alt="Trabalho 4" onclick="escolher(this)"><div class="texto"><h3>Stories</h3><p data-pt="Artes pra stories e status." data-en="Art for stories and status." data-es="Artes para historias y estados.">Artes pra stories e status.</p></div></div>
+    <div class="trabalho"><img src="trabalho5.jpg" alt="Trabalho 5" onclick="escolher(this)"><div class="texto"><h3 data-pt="Diagramação" data-en="Layout" data-es="Diagramación">Diagramação</h3><p data-pt="Páginas internas organizadas." data-en="Organized inner pages." data-es="Páginas internas organizadas.">Páginas internas organizadas.</p></div></div>
+    <div class="trabalho"><img src="trabalho6.jpg" alt="Trabalho 6" onclick="escolher(this)"><div class="texto"><h3 data-pt="Promoções" data-en="Promotions" data-es="Promociones">Promoções</h3><p data-pt="Artes de oferta e campanha." data-en="Offer and campaign art." data-es="Artes de ofertas y campañas.">Artes de oferta e campanha.</p></div></div>
+  </div>
+</div></section>
+
+<section class="contato" id="contato"><div class="container">
+  <h2 data-pt="Vamos criar?" data-en="Let's create?" data-es="¿Creamos algo?">Vamos criar?</h2>
+  <p class="sub" data-pt="Chama no WhatsApp e pede seu orçamento sem compromisso." data-en="Message me on WhatsApp and get a free quote." data-es="Escríbeme por WhatsApp y pide tu presupuesto sin compromiso.">Chama no WhatsApp e pede seu orçamento sem compromisso.</p>
+  <a class="btn" href="https://wa.me/5511982311608" target="_blank">💬 (11) 98231-1608</a>
+</div></section>
+
+<footer>© 2027 Sabrina Lemos • Designer Gráfica</footer>
+<a class="whats" href="https://wa.me/5511982311608" target="_blank">💬</a>
+<input type="file" id="arquivo" accept="image/*" hidden>
+
+<script>
+  let alvo=null;
+  function escolher(img){alvo=img;document.getElementById('arquivo').click()}
+  document.getElementById('arquivo').onchange=e=>{
+    const f=e.target.files[0];
+    if(f&&alvo)alvo.src=URL.createObjectURL(f);
+  };
+  function tema(nome){document.body.className=nome}
+  const idiomas=['pt','en','es'];
+  const rotulos={pt:'🌐 EN',en:'🌐 ES',es:'🌐 PT'};
+  let atual=0;
+  function traduzir(){
+    atual=(atual+1)%3;
+    const lang=idiomas[atual];
+    document.querySelectorAll('[data-'+lang+']').forEach(el=>el.textContent=el.dataset[lang]);
+    document.getElementById('btnIdioma').textContent=rotulos[lang];
+    document.documentElement.lang=lang==='pt'?'pt-BR':lang;
+  }
+</script>
+</body>
+</html>
