@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#080808">
 <title>Sabrina Lemos | Designer Gráfica</title>
-<meta name="description" content="Sabrina Lemos, Designer Gráfica. Jornal, jornal de mercado, diagramação e mídias sociais.">
+<meta name="description" content="Portfólio de Sabrina Lemos, Designer Gráfica. Tabloide para varejo, mídias sociais, logotipo, cardápio, catálogo e papelaria. Disponível para contratação.">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
@@ -87,8 +87,6 @@ footer span{color:var(--primary)}
 .whatsapp-text{font-size:10px;font-weight:700;color:#fff;background:rgba(0,0,0,.72);padding:5px 10px;border-radius:20px;text-align:center;line-height:1.45;border:1px solid var(--border)}
 .revelar{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
 .revelar.visivel{opacity:1;transform:translateY(0)}
-
-/* ===== CELULAR ===== */
 @media(max-width:850px){
   .menu a{display:none}
   .logo{font-size:19px}
@@ -102,9 +100,11 @@ footer span{color:var(--primary)}
   .btn-topo .rotulo{display:none}
   section{padding:58px 0}
   .sub{margin-bottom:34px}
+  .card{padding:26px 20px}
   .trabalho img{height:210px}
   .whatsapp-float{bottom:16px;right:16px}
-  .whatsapp-btn{width:56px;height:56px;font-size:29px}
+  .whatsapp-btn{width:54px;height:54px;font-size:28px}
+  .whatsapp-text{display:none}
 }
 @media(max-width:380px){
   .logo{font-size:17px}
@@ -121,17 +121,15 @@ footer span{color:var(--primary)}
 <body>
 
 <!--
-
   LINKS DAS FOTOS: procure por COLE AQUI no codigo
     1. FOTO DE PERFIL dela
     2. FOTO 1 ate FOTO 6 dos trabalhos
-
 -->
 
 <header><div class="container"><nav>
   <div class="logo">Sabrina <span>Lemos</span></div>
   <div class="menu">
-    <a href="#servicos" data-pt="Serviços" data-en="Services" data-es="Servicios">Serviços</a>
+    <a href="#atuacao" data-pt="Áreas de Atuação" data-en="Expertise" data-es="Áreas de Trabajo">Áreas de Atuação</a>
     <a href="#sobre" data-pt="Sobre" data-en="About" data-es="Sobre mí">Sobre</a>
     <a href="#portfolio" data-pt="Portfólio" data-en="Portfolio" data-es="Portafolio">Portfólio</a>
     <a href="#contato" data-pt="Contato" data-en="Contact" data-es="Contacto">Contato</a>
@@ -161,11 +159,11 @@ footer span{color:var(--primary)}
 
 <section class="hero"><div class="container"><div class="hero-grid">
   <div>
-    <div class="selo"><i></i><span data-pt="Agenda aberta para novos projetos" data-en="Open for new projects" data-es="Agenda abierta para nuevos proyectos">Agenda aberta para novos projetos</span></div>
+    <div class="selo"><i></i><span data-pt="Disponível para contratação" data-en="Available for hire" data-es="Disponible para contratación">Disponível para contratação</span></div>
     <h1><span class="brilho" data-pt="Design que vende," data-en="Design that sells," data-es="Diseño que vende,">Design que vende,</span><br><span data-pt="arte que chama atenção." data-en="art that gets attention." data-es="arte que llama la atención.">arte que chama atenção.</span></h1>
-    <p data-pt="Sou Sabrina Lemos, designer gráfica especialista em jornal, diagramação e mídias sociais. Transformo sua ideia em arte profissional, bonita e pronta pra atrair cliente." data-en="I am Sabrina Lemos, a graphic designer specialized in newspapers, layout design and social media. I turn your idea into professional, beautiful art ready to attract clients." data-es="Soy Sabrina Lemos, diseñadora gráfica especializada en periódicos, diagramación y redes sociales. Convierto tu idea en arte profesional, bonito y listo para atraer clientes.">Sou Sabrina Lemos, designer gráfica especialista em jornal, diagramação e mídias sociais. Transformo sua ideia em arte profissional, bonita e pronta pra atrair cliente.</p>
-    <a class="btn" href="https://wa.me/5511982311608?text=Oi%20Sabrina!%20Quero%20um%20or%C3%A7amento%20de%20design." target="_blank"><i class="fab fa-whatsapp"></i><span data-pt="Pedir orçamento" data-en="Get a quote" data-es="Pedir presupuesto">Pedir orçamento</span></a>
-    <a class="btn outline" href="#portfolio"><i class="fas fa-eye"></i><span data-pt="Ver trabalhos" data-en="See my work" data-es="Ver trabajos">Ver trabalhos</span></a>
+    <p data-pt="Sou Sabrina Lemos, designer gráfica com experiência em tabloide para varejo, diagramação e mídias sociais. Busco uma oportunidade para somar na equipe de design da sua empresa, com entrega no prazo e arquivo pronto pra impressão e digital." data-en="I am Sabrina Lemos, a graphic designer experienced in retail flyers, layout design and social media. I am looking for an opportunity to join your design team, delivering on time with print and digital ready files." data-es="Soy Sabrina Lemos, diseñadora gráfica con experiencia en folletos para comercio, diagramación y redes sociales. Busco una oportunidad para sumarme al equipo de diseño de tu empresa, con entrega a tiempo y archivos listos para impresión y digital.">Sou Sabrina Lemos, designer gráfica com experiência em tabloide para varejo, diagramação e mídias sociais. Busco uma oportunidade para somar na equipe de design da sua empresa, com entrega no prazo e arquivo pronto pra impressão e digital.</p>
+    <a class="btn" href="#portfolio"><i class="fas fa-eye"></i><span data-pt="Ver portfólio" data-en="See portfolio" data-es="Ver portafolio">Ver portfólio</span></a>
+    <a class="btn outline" href="https://wa.me/5511982311608?text=Oi%20Sabrina!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20uma%20oportunidade." target="_blank"><i class="fab fa-whatsapp"></i><span data-pt="Falar comigo" data-en="Talk to me" data-es="Hablar conmigo">Falar comigo</span></a>
   </div>
   <div class="foto-wrap">
     <!-- ================= FOTO DE PERFIL AQUI ================= -->
@@ -174,14 +172,17 @@ footer span{color:var(--primary)}
   </div>
 </div></div></section>
 
-<section id="servicos"><div class="container">
-  <h2 class="revelar"><span data-pt="Meus" data-en="My" data-es="Mis">Meus</span> <span style="color:inherit" data-pt="Serviços" data-en="Services" data-es="Servicios">Serviços</span></h2>
-  <p class="sub revelar" data-pt="Arte profissional pra sua empresa vender mais" data-en="Professional art to help your business sell more" data-es="Arte profesional para que tu empresa venda más">Arte profissional pra sua empresa vender mais</p>
+<section id="atuacao"><div class="container">
+  <h2 class="revelar"><span data-pt="Áreas de" data-en="Areas of" data-es="Áreas de">Áreas de</span> <span style="color:inherit" data-pt="Atuação" data-en="Expertise" data-es="Trabajo">Atuação</span></h2>
+  <p class="sub revelar" data-pt="O que eu sei fazer e posso entregar na sua empresa" data-en="What I can do and deliver at your company" data-es="Lo que sé hacer y puedo entregar en tu empresa">O que eu sei fazer e posso entregar na sua empresa</p>
   <div class="grid">
-    <div class="card revelar tilt"><i class="fas fa-newspaper"></i><h3 data-pt="Jornal" data-en="Newspaper" data-es="Periódico">Jornal</h3><p data-pt="Criação e montagem completa de jornal, com capa chamativa e páginas organizadas." data-en="Complete newspaper creation and layout, with an eye-catching cover and organized pages." data-es="Creación y montaje completo de periódicos, con portada llamativa y páginas organizadas.">Criação e montagem completa de jornal, com capa chamativa e páginas organizadas.</p></div>
-    <div class="card revelar tilt"><i class="fas fa-cart-shopping"></i><h3 data-pt="Jornal de Mercado" data-en="Supermarket Flyer" data-es="Folleto de Mercado">Jornal de Mercado</h3><p data-pt="Tabloide de ofertas que faz o cliente parar, olhar o preço e entrar na loja." data-en="Offer flyers that make customers stop, check the price and walk into the store." data-es="Folletos de ofertas que hacen que el cliente se detenga, mire el precio y entre a la tienda.">Tabloide de ofertas que faz o cliente parar, olhar o preço e entrar na loja.</p></div>
-    <div class="card revelar tilt"><i class="fas fa-pen-ruler"></i><h3 data-pt="Diagramação" data-en="Layout Design" data-es="Diagramación">Diagramação</h3><p data-pt="Organização de textos, fotos e anúncios com leitura fácil e visual profissional." data-en="Organization of text, photos and ads with easy reading and a professional look." data-es="Organización de textos, fotos y anuncios con lectura fácil y aspecto profesional.">Organização de textos, fotos e anúncios com leitura fácil e visual profissional.</p></div>
-    <div class="card revelar tilt"><i class="fas fa-mobile-screen"></i><h3 data-pt="Mídias Sociais" data-en="Social Media" data-es="Redes Sociales">Mídias Sociais</h3><p data-pt="Posts e stories pra Instagram e Facebook que param o dedo de quem tá rolando." data-en="Posts and stories for Instagram and Facebook that stop the scroll." data-es="Publicaciones e historias para Instagram y Facebook que detienen el dedo al deslizar.">Posts e stories pra Instagram e Facebook que param o dedo de quem tá rolando.</p></div>
+    <div class="card revelar tilt"><i class="fas fa-cart-shopping"></i><h3 data-pt="Tabloide para Varejo" data-en="Retail Flyers" data-es="Folletos para Comercio">Tabloide para Varejo</h3><p data-pt="Jornal de ofertas de mercado e loja, com capa chamativa, preço em destaque e diagramação completa das páginas." data-en="Supermarket and store offer flyers, with eye-catching covers, highlighted prices and complete page layout." data-es="Folletos de ofertas de mercado y tienda, con portada llamativa, precios destacados y diagramación completa.">Jornal de ofertas de mercado e loja, com capa chamativa, preço em destaque e diagramação completa das páginas.</p></div>
+    <div class="card revelar tilt"><i class="fas fa-mobile-screen"></i><h3 data-pt="Mídias Sociais" data-en="Social Media" data-es="Redes Sociales">Mídias Sociais</h3><p data-pt="Posts e stories pra Instagram e Facebook, seguindo a identidade da marca." data-en="Posts and stories for Instagram and Facebook, following the brand identity." data-es="Publicaciones e historias para Instagram y Facebook, siguiendo la identidad de la marca.">Posts e stories pra Instagram e Facebook, seguindo a identidade da marca.</p></div>
+    <div class="card revelar tilt"><i class="fas fa-pen-nib"></i><h3 data-pt="Logotipo" data-en="Logo Design" data-es="Logotipo">Logotipo</h3><p data-pt="Criação de logo e identidade visual pra marca ser reconhecida e passar confiança." data-en="Logo and visual identity creation so the brand is recognized and builds trust." data-es="Creación de logo e identidad visual para que la marca sea reconocida y transmita confianza.">Criação de logo e identidade visual pra marca ser reconhecida e passar confiança.</p></div>
+    <div class="card revelar tilt"><i class="fas fa-utensils"></i><h3 data-pt="Cardápio" data-en="Menu Design" data-es="Menú">Cardápio</h3><p data-pt="Cardápio bonito e organizado, que valoriza o prato e facilita o pedido." data-en="Beautiful, organized menus that highlight dishes and make ordering easier." data-es="Menús bonitos y organizados que valorizan el plato y facilitan el pedido.">Cardápio bonito e organizado, que valoriza o prato e facilita o pedido.</p></div>
+    <div class="card revelar tilt"><i class="fas fa-book-open"></i><h3 data-pt="Catálogo de Apresentação" data-en="Presentation Catalog" data-es="Catálogo de Presentación">Catálogo de Apresentação</h3><p data-pt="Catálogo de produtos e serviços, pronto pra impressão, WhatsApp e apresentação comercial." data-en="Product and service catalogs, ready for print, WhatsApp and sales presentations." data-es="Catálogos de productos y servicios, listos para impresión, WhatsApp y presentación comercial.">Catálogo de produtos e serviços, pronto pra impressão, WhatsApp e apresentação comercial.</p></div>
+    <div class="card revelar tilt"><i class="fas fa-mug-hot"></i><h3 data-pt="Arte para Personalizados" data-en="Custom Product Art" data-es="Arte para Personalizados">Arte para Personalizados</h3><p data-pt="Arte pra caneca, camiseta, banner e brindes, no tamanho certo pra produção." data-en="Art for mugs, t-shirts, banners and gifts, in the right size for production." data-es="Arte para tazas, camisetas, banners y regalos, en el tamaño correcto para producción.">Arte pra caneca, camiseta, banner e brindes, no tamanho certo pra produção.</p></div>
+    <div class="card revelar tilt"><i class="fas fa-envelope-open-text"></i><h3 data-pt="Papelaria Personalizada" data-en="Custom Stationery" data-es="Papelería Personalizada">Papelaria Personalizada</h3><p data-pt="Cartão de visita, panfleto, adesivo e tag, tudo combinando com a identidade da empresa." data-en="Business cards, flyers, stickers and tags, all matching the company identity." data-es="Tarjetas de visita, folletos, adhesivos y etiquetas, todo combinando con la identidad de la empresa.">Cartão de visita, panfleto, adesivo e tag, tudo combinando com a identidade da empresa.</p></div>
   </div>
 </div></section>
 
@@ -191,42 +192,42 @@ footer span{color:var(--primary)}
   <div class="skills revelar">
     <div class="skill">CorelDRAW</div>
     <div class="skill" data-pt="Photoshop (estudando)" data-en="Photoshop (studying)" data-es="Photoshop (estudiando)">Photoshop (estudando)</div>
-    <div class="skill" data-pt="Diagramação" data-en="Layout" data-es="Diagramación">Diagramação</div>
+    <div class="skill" data-pt="Tabloide e Diagramação" data-en="Flyers and Layout" data-es="Folletos y Diagramación">Tabloide e Diagramação</div>
     <div class="skill" data-pt="Mídias Sociais" data-en="Social Media" data-es="Redes Sociales">Mídias Sociais</div>
-    <div class="skill" data-pt="Jornal e Tabloide" data-en="Newspaper and Flyers" data-es="Periódico y Folletos">Jornal e Tabloide</div>
+    <div class="skill" data-pt="Logotipo e Papelaria" data-en="Logo and Stationery" data-es="Logotipo y Papelería">Logotipo e Papelaria</div>
   </div>
 </div></section>
 
 <section id="portfolio"><div class="container">
-  <h2 class="revelar"><span data-pt="Meus" data-en="My" data-es="Mis">Meus</span> <span style="color:inherit" data-pt="Trabalhos" data-en="Work" data-es="Trabajos">Trabalhos</span></h2>
-  <p class="sub revelar" data-pt="Alguns trabalhos recentes" data-en="Some recent work" data-es="Algunos trabajos recientes">Alguns trabalhos recentes</p>
+  <h2 class="revelar"><span data-pt="Meu" data-en="My" data-es="Mi">Meu</span> <span style="color:inherit" data-pt="Portfólio" data-en="Portfolio" data-es="Portafolio">Portfólio</span></h2>
+  <p class="sub revelar" data-pt="Trabalhos que mostram minha experiência na prática" data-en="Work that shows my experience in practice" data-es="Trabajos que muestran mi experiencia en la práctica">Trabalhos que mostram minha experiência na prática</p>
   <div class="grid">
-    <!-- ================= FOTO 1 AQUI: JORNAL ================= -->
-    <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_1_JORNAL" alt="Jornal"><div class="texto"><h3 data-pt="Jornal" data-en="Newspaper" data-es="Periódico">Jornal</h3><p data-pt="Capa e páginas diagramadas." data-en="Cover and layout pages." data-es="Portada y páginas diagramadas.">Capa e páginas diagramadas.</p></div></div>
-    <!-- ================= FOTO 2 AQUI: JORNAL DE MERCADO ================= -->
-    <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_2_JORNAL_DE_MERCADO" alt="Jornal de Mercado"><div class="texto"><h3 data-pt="Jornal de Mercado" data-en="Supermarket Flyer" data-es="Folleto de Mercado">Jornal de Mercado</h3><p data-pt="Tabloide de ofertas semanal." data-en="Weekly offer flyer." data-es="Folleto de ofertas semanal.">Tabloide de ofertas semanal.</p></div></div>
+    <!-- ================= FOTO 1 AQUI: TABLOIDE ================= -->
+    <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_1_TABLOIDE" alt="Tabloide para Varejo"><div class="texto"><h3 data-pt="Tabloide para Varejo" data-en="Retail Flyers" data-es="Folletos para Comercio">Tabloide para Varejo</h3><p data-pt="Jornal de ofertas diagramado." data-en="Offer flyer layout." data-es="Folleto de ofertas diagramado.">Jornal de ofertas diagramado.</p></div></div>
+    <!-- ================= FOTO 2 AQUI: LOGOTIPO ================= -->
+    <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_2_LOGOTIPO" alt="Logotipo"><div class="texto"><h3 data-pt="Logotipo" data-en="Logo Design" data-es="Logotipo">Logotipo</h3><p data-pt="Identidade visual de marca." data-en="Brand visual identity." data-es="Identidad visual de marca.">Identidade visual de marca.</p></div></div>
     <!-- ================= FOTO 3 AQUI: MIDIAS SOCIAIS ================= -->
     <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_3_MIDIAS_SOCIAIS" alt="Mídias Sociais"><div class="texto"><h3 data-pt="Mídias Sociais" data-en="Social Media" data-es="Redes Sociales">Mídias Sociais</h3><p data-pt="Posts pra Instagram." data-en="Instagram posts." data-es="Publicaciones para Instagram.">Posts pra Instagram.</p></div></div>
-    <!-- ================= FOTO 4 AQUI: STORIES ================= -->
-    <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_4_STORIES" alt="Stories"><div class="texto"><h3>Stories</h3><p data-pt="Artes pra stories e status." data-en="Art for stories and status." data-es="Artes para historias y estados.">Artes pra stories e status.</p></div></div>
-    <!-- ================= FOTO 5 AQUI: DIAGRAMACAO ================= -->
-    <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_5_DIAGRAMACAO" alt="Diagramação"><div class="texto"><h3 data-pt="Diagramação" data-en="Layout" data-es="Diagramación">Diagramação</h3><p data-pt="Páginas internas organizadas." data-en="Organized inner pages." data-es="Páginas internas organizadas.">Páginas internas organizadas.</p></div></div>
-    <!-- ================= FOTO 6 AQUI: PROMOCOES ================= -->
-    <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_6_PROMOCOES" alt="Promoções"><div class="texto"><h3 data-pt="Promoções" data-en="Promotions" data-es="Promociones">Promoções</h3><p data-pt="Artes de oferta e campanha." data-en="Offer and campaign art." data-es="Artes de ofertas y campañas.">Artes de oferta e campanha.</p></div></div>
+    <!-- ================= FOTO 4 AQUI: CARDAPIO ================= -->
+    <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_4_CARDAPIO" alt="Cardápio"><div class="texto"><h3 data-pt="Cardápio" data-en="Menu Design" data-es="Menú">Cardápio</h3><p data-pt="Cardápio pra restaurante e delivery." data-en="Menu for restaurant and delivery." data-es="Menú para restaurante y delivery.">Cardápio pra restaurante e delivery.</p></div></div>
+    <!-- ================= FOTO 5 AQUI: CATALOGO ================= -->
+    <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_5_CATALOGO" alt="Catálogo"><div class="texto"><h3 data-pt="Catálogo" data-en="Catalog" data-es="Catálogo">Catálogo</h3><p data-pt="Catálogo de apresentação." data-en="Presentation catalog." data-es="Catálogo de presentación.">Catálogo de apresentação.</p></div></div>
+    <!-- ================= FOTO 6 AQUI: PERSONALIZADOS ================= -->
+    <div class="trabalho revelar tilt"><img src="COLE_AQUI_LINK_DA_FOTO_6_PERSONALIZADOS" alt="Personalizados"><div class="texto"><h3 data-pt="Personalizados" data-en="Custom Products" data-es="Personalizados">Personalizados</h3><p data-pt="Caneca, camiseta e banner." data-en="Mugs, t-shirts and banners." data-es="Tazas, camisetas y banners.">Caneca, camiseta e banner.</p></div></div>
   </div>
 </div></section>
 
 <section class="contato" id="contato"><div class="container">
-  <h2 class="revelar"><span data-pt="Vamos" data-en="Let's" data-es="¿Creamos">Vamos</span> <span style="color:inherit" data-pt="criar?" data-en="create?" data-es="algo?">criar?</span></h2>
-  <p class="sub revelar" data-pt="Chama no WhatsApp e pede seu orçamento sem compromisso." data-en="Message me on WhatsApp and get a free quote." data-es="Escríbeme por WhatsApp y pide tu presupuesto sin compromiso.">Chama no WhatsApp e pede seu orçamento sem compromisso.</p>
-  <a class="btn revelar" href="https://wa.me/5511982311608" target="_blank"><i class="fab fa-whatsapp"></i>(11) 98231-1608</a>
+  <h2 class="revelar"><span data-pt="Vamos" data-en="Let's" data-es="¿Hablamos">Vamos</span> <span style="color:inherit" data-pt="conversar?" data-en="talk?" data-es="de la vacante?">conversar?</span></h2>
+  <p class="sub revelar" data-pt="Estou disponível para entrevista e teste prático. Chama no WhatsApp que respondo rapidinho." data-en="I am available for interviews and practical tests. Message me on WhatsApp and I will reply quickly." data-es="Estoy disponible para entrevista y prueba práctica. Escríbeme por WhatsApp y respondo rápido.">Estou disponível para entrevista e teste prático. Chama no WhatsApp que respondo rapidinho.</p>
+  <a class="btn revelar" href="https://wa.me/5511982311608?text=Oi%20Sabrina!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20uma%20oportunidade." target="_blank"><i class="fab fa-whatsapp"></i>(11) 98231-1608</a>
 </div></section>
 
 <footer>© 2027 Sabrina Lemos <span>•</span> <span data-pt="Designer Gráfica" data-en="Graphic Designer" data-es="Diseñadora Gráfica">Designer Gráfica</span></footer>
 
-<a href="https://wa.me/5511982311608?text=Oi%20Sabrina!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20design." target="_blank" rel="noopener" class="whatsapp-float">
+<a href="https://wa.me/5511982311608?text=Oi%20Sabrina!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20uma%20oportunidade." target="_blank" rel="noopener" class="whatsapp-float">
   <div class="whatsapp-btn"><i class="fab fa-whatsapp"></i></div>
-  <div class="whatsapp-text"><span data-pt="Dúvidas?" data-en="Questions?" data-es="¿Dudas?">Dúvidas?</span><br><span data-pt="Fale comigo" data-en="Talk to me" data-es="Habla conmigo">Fale comigo</span></div>
+  <div class="whatsapp-text"><span data-pt="Tem uma vaga?" data-en="Hiring?" data-es="¿Hay vacante?">Tem uma vaga?</span><br><span data-pt="Fale comigo" data-en="Talk to me" data-es="Habla conmigo">Fale comigo</span></div>
 </a>
 
 <script>
@@ -255,15 +256,12 @@ function traduzir(lang){
 tema(localStorage.getItem('sabrina-tema')||'');
 localStorage.removeItem('sabrina-idioma');
 traduzir('pt');
-
 const observador=new IntersectionObserver(function(entradas){
   entradas.forEach(function(e){
     if(e.isIntersecting){e.target.classList.add('visivel');observador.unobserve(e.target)}
   });
 },{threshold:.1});
 document.querySelectorAll('.revelar').forEach(function(el){observador.observe(el)});
-
-/* 3D so onde tem mouse, no celular nao trava a rolagem */
 if(window.matchMedia('(hover:hover) and (pointer:fine)').matches){
   document.querySelectorAll('.tilt').forEach(function(el){
     el.addEventListener('mousemove',function(e){
