@@ -48,8 +48,7 @@ h1 span{color:var(--primary)}
 .btn{display:inline-flex;align-items:center;gap:11px;background:linear-gradient(135deg,var(--primary),var(--dark));color:#fff;padding:18px 36px;border-radius:60px;font-weight:800;font-size:15px;margin-right:10px;box-shadow:0 10px 30px var(--border)}
 .btn.outline{background:transparent;border:1px solid var(--border);color:var(--primary);box-shadow:none}
 .foto-wrap{text-align:center}
-.foto{width:320px;height:320px;max-width:82vw;object-fit:cover;border-radius:50%;border:3px solid var(--primary);box-shadow:0 0 45px var(--border);cursor:pointer;background:var(--card)}
-.dica{color:var(--suave);font-size:12px;font-weight:700;margin-top:15px}
+.foto{width:320px;height:320px;max-width:82vw;object-fit:cover;border-radius:50%;border:3px solid var(--primary);box-shadow:0 0 45px var(--border);background:linear-gradient(135deg,var(--primary),#1a1a1a)}
 section{padding:85px 0}
 h2{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,44px);text-align:center;font-weight:900}
 h2 span{color:var(--primary)}
@@ -63,7 +62,7 @@ h2 span{color:var(--primary)}
 .skills{display:flex;flex-wrap:wrap;gap:11px;justify-content:center}
 .skill{border:1px solid var(--border);color:var(--soft);padding:11px 22px;border-radius:50px;font-weight:900;font-size:14px}
 .trabalho{background:var(--card);border:1px solid var(--border);border-radius:20px;overflow:hidden}
-.trabalho img{width:100%;height:225px;object-fit:cover;display:block;cursor:pointer;background:linear-gradient(135deg,var(--primary),#1a1a1a)}
+.trabalho img{width:100%;height:225px;object-fit:cover;display:block;background:linear-gradient(135deg,var(--primary),#1a1a1a)}
 .trabalho .texto{padding:21px}
 .trabalho p{color:var(--suave);font-size:14px;font-weight:600;margin-top:7px}
 .contato{text-align:center}
@@ -83,6 +82,16 @@ footer span{color:var(--primary)}
 </style>
 </head>
 <body>
+
+<!--
+
+  LINKS DAS FOTOS: procure por COLE AQUI no codigo
+    1. FOTO DE PERFIL dela
+    2. FOTO 1 ate FOTO 6 dos trabalhos
+  Apague o texto COLE... e cole o link da foto
+  Exemplo: src="https://i.imgur.com/abc123.jpg"
+
+-->
 
 <header><div class="container"><nav>
   <div class="logo">Sabrina <span>Lemos</span></div>
@@ -124,8 +133,10 @@ footer span{color:var(--primary)}
     <a class="btn outline" href="#portfolio"><i class="fas fa-eye"></i><span data-pt="Ver trabalhos" data-en="See my work" data-es="Ver trabajos">Ver trabalhos</span></a>
   </div>
   <div class="foto-wrap">
-    <img class="foto" src="foto-sabrina.jpg" alt="Sabrina Lemos" onclick="escolher(this)">
-    <p class="dica" data-pt="Clique na foto pra trocar" data-en="Click the photo to change it" data-es="Haz clic en la foto para cambiarla">Clique na foto pra trocar</p>
+    <!-- ================= FOTO DE PERFIL AQUI ================= -->
+    <!-- COLE AQUI o link da foto de perfil dela, no lugar do texto abaixo -->
+    <img class="foto" src="COLE_AQUI_LINK_DA_FOTO_DE_PERFIL" alt="Sabrina Lemos">
+    <!-- ================= FIM FOTO DE PERFIL ================= -->
   </div>
 </div></div></section>
 
@@ -154,14 +165,27 @@ footer span{color:var(--primary)}
 
 <section id="portfolio"><div class="container">
   <h2><span data-pt="Meus" data-en="My" data-es="Mis">Meus</span> <span style="color:inherit" data-pt="Trabalhos" data-en="Work" data-es="Trabajos">Trabalhos</span></h2>
-  <p class="sub" data-pt="Clique em cada espaço pra colocar a imagem do trabalho" data-en="Click each space to add the work image" data-es="Haz clic en cada espacio para poner la imagen del trabajo">Clique em cada espaço pra colocar a imagem do trabalho</p>
+  <p class="sub" data-pt="Alguns trabalhos recentes" data-en="Some recent work" data-es="Algunos trabajos recientes">Alguns trabalhos recentes</p>
   <div class="grid">
-    <div class="trabalho"><img src="trabalho1.jpg" alt="Trabalho 1" onclick="escolher(this)"><div class="texto"><h3 data-pt="Jornal" data-en="Newspaper" data-es="Periódico">Jornal</h3><p data-pt="Capa e páginas diagramadas." data-en="Cover and layout pages." data-es="Portada y páginas diagramadas.">Capa e páginas diagramadas.</p></div></div>
-    <div class="trabalho"><img src="trabalho2.jpg" alt="Trabalho 2" onclick="escolher(this)"><div class="texto"><h3 data-pt="Jornal de Mercado" data-en="Supermarket Flyer" data-es="Folleto de Mercado">Jornal de Mercado</h3><p data-pt="Tabloide de ofertas semanal." data-en="Weekly offer flyer." data-es="Folleto de ofertas semanal.">Tabloide de ofertas semanal.</p></div></div>
-    <div class="trabalho"><img src="trabalho3.jpg" alt="Trabalho 3" onclick="escolher(this)"><div class="texto"><h3 data-pt="Mídias Sociais" data-en="Social Media" data-es="Redes Sociales">Mídias Sociais</h3><p data-pt="Posts pra Instagram." data-en="Instagram posts." data-es="Publicaciones para Instagram.">Posts pra Instagram.</p></div></div>
-    <div class="trabalho"><img src="trabalho4.jpg" alt="Trabalho 4" onclick="escolher(this)"><div class="texto"><h3>Stories</h3><p data-pt="Artes pra stories e status." data-en="Art for stories and status." data-es="Artes para historias y estados.">Artes pra stories e status.</p></div></div>
-    <div class="trabalho"><img src="trabalho5.jpg" alt="Trabalho 5" onclick="escolher(this)"><div class="texto"><h3 data-pt="Diagramação" data-en="Layout" data-es="Diagramación">Diagramação</h3><p data-pt="Páginas internas organizadas." data-en="Organized inner pages." data-es="Páginas internas organizadas.">Páginas internas organizadas.</p></div></div>
-    <div class="trabalho"><img src="trabalho6.jpg" alt="Trabalho 6" onclick="escolher(this)"><div class="texto"><h3 data-pt="Promoções" data-en="Promotions" data-es="Promociones">Promoções</h3><p data-pt="Artes de oferta e campanha." data-en="Offer and campaign art." data-es="Artes de ofertas y campañas.">Artes de oferta e campanha.</p></div></div>
+
+    <!-- ================= FOTO 1 AQUI: JORNAL ================= -->
+    <div class="trabalho"><img src="COLE_AQUI_LINK_DA_FOTO_1_JORNAL" alt="Jornal"><div class="texto"><h3 data-pt="Jornal" data-en="Newspaper" data-es="Periódico">Jornal</h3><p data-pt="Capa e páginas diagramadas." data-en="Cover and layout pages." data-es="Portada y páginas diagramadas.">Capa e páginas diagramadas.</p></div></div>
+
+    <!-- ================= FOTO 2 AQUI: JORNAL DE MERCADO ================= -->
+    <div class="trabalho"><img src="COLE_AQUI_LINK_DA_FOTO_2_JORNAL_DE_MERCADO" alt="Jornal de Mercado"><div class="texto"><h3 data-pt="Jornal de Mercado" data-en="Supermarket Flyer" data-es="Folleto de Mercado">Jornal de Mercado</h3><p data-pt="Tabloide de ofertas semanal." data-en="Weekly offer flyer." data-es="Folleto de ofertas semanal.">Tabloide de ofertas semanal.</p></div></div>
+
+    <!-- ================= FOTO 3 AQUI: MIDIAS SOCIAIS ================= -->
+    <div class="trabalho"><img src="COLE_AQUI_LINK_DA_FOTO_3_MIDIAS_SOCIAIS" alt="Mídias Sociais"><div class="texto"><h3 data-pt="Mídias Sociais" data-en="Social Media" data-es="Redes Sociales">Mídias Sociais</h3><p data-pt="Posts pra Instagram." data-en="Instagram posts." data-es="Publicaciones para Instagram.">Posts pra Instagram.</p></div></div>
+
+    <!-- ================= FOTO 4 AQUI: STORIES ================= -->
+    <div class="trabalho"><img src="COLE_AQUI_LINK_DA_FOTO_4_STORIES" alt="Stories"><div class="texto"><h3>Stories</h3><p data-pt="Artes pra stories e status." data-en="Art for stories and status." data-es="Artes para historias y estados.">Artes pra stories e status.</p></div></div>
+
+    <!-- ================= FOTO 5 AQUI: DIAGRAMACAO ================= -->
+    <div class="trabalho"><img src="COLE_AQUI_LINK_DA_FOTO_5_DIAGRAMACAO" alt="Diagramação"><div class="texto"><h3 data-pt="Diagramação" data-en="Layout" data-es="Diagramación">Diagramação</h3><p data-pt="Páginas internas organizadas." data-en="Organized inner pages." data-es="Páginas internas organizadas.">Páginas internas organizadas.</p></div></div>
+
+    <!-- ================= FOTO 6 AQUI: PROMOCOES ================= -->
+    <div class="trabalho"><img src="COLE_AQUI_LINK_DA_FOTO_6_PROMOCOES" alt="Promoções"><div class="texto"><h3 data-pt="Promoções" data-en="Promotions" data-es="Promociones">Promoções</h3><p data-pt="Artes de oferta e campanha." data-en="Offer and campaign art." data-es="Artes de ofertas y campañas.">Artes de oferta e campanha.</p></div></div>
+
   </div>
 </div></section>
 
@@ -177,15 +201,8 @@ footer span{color:var(--primary)}
   <div class="whatsapp-btn"><i class="fab fa-whatsapp"></i></div>
   <div class="whatsapp-text"><span data-pt="Dúvidas?" data-en="Questions?" data-es="¿Dudas?">Dúvidas?</span><br><span data-pt="Fale comigo" data-en="Talk to me" data-es="Habla conmigo">Fale comigo</span></div>
 </a>
-<input type="file" id="arquivo" accept="image/*" hidden>
 
 <script>
-let alvo=null;
-function escolher(img){alvo=img;document.getElementById('arquivo').click()}
-document.getElementById('arquivo').onchange=function(e){
-  const f=e.target.files[0];
-  if(f&&alvo)alvo.src=URL.createObjectURL(f);
-};
 function abrir(id,ev){
   ev.stopPropagation();
   document.querySelectorAll('.painel').forEach(function(p){
